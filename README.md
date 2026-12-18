@@ -11,6 +11,8 @@ Ces liens donnent accès à la [dernière version stable](https://github.com/Der
 
 ## Mettre à jour Projet_05
 
+**Windows · Si le message VCRUNTIME140.dll apparaît**, installe la version 1.11.4 ou une version plus récente avec le lien Windows ci-dessus. Tu peux l’installer par-dessus l’ancienne version. La mise à jour automatique de l’interface ne remplace pas le lanceur Windows. Garde le même navigateur et le même profil pour retrouver ta progression.
+
 Si tu utilises la version 1.7.1 ou une autre version antérieure à 1.11.0, installe une fois la dernière version avec le lien de ton système.
 
 À partir de la version 1.11.0, relance Projet_05 depuis Applications ou le menu Démarrer avec une connexion Internet. Le lanceur récupère automatiquement le fichier de mise à jour et vérifie sa signature. Tu peux continuer à jouer hors connexion.
