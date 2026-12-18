@@ -9,10 +9,14 @@ Projet_05 est un outil d’entraînement au poker préflop. Les deux installateu
 
 Ces liens donnent accès à la [dernière version stable](https://github.com/Derrocheur/Projet_05-telechargements/releases/latest) sans compte GitHub. Les deux installateurs sont distribués sans signature d’éditeur.
 
+## [Nouveautés de la version 1.12.0](https://github.com/Derrocheur/Projet_05-telechargements/releases/tag/v1.12.0)
+
+Clique sur **Voir le bilan** pour examiner tes décisions main par main. Dans **Progression**, compare tes sessions, filtre les résultats et rejoue les erreurs de ta sélection. Les nouvelles mains notées en **Push/Fold** y figurent aussi.
+
 ## Guides PDF
 
-- [Mode d’emploi illustré de Projet_05](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.11.4/Projet_05-Mode-emploi.pdf) (10 pages) pour régler tes sessions, lire les grilles et revoir tes erreurs.
-- [Installer Projet_05 si Windows affiche SmartScreen](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.11.4/Projet_05-SmartScreen-Windows-1.11.4.pdf) (1 page) pour suivre les quatre étapes en images.
+- [Mode d’emploi illustré de Projet_05](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.12.0/Projet_05-Mode-emploi.pdf) (10 pages). La page 6 explique le bilan, les filtres et la révision des erreurs.
+- [Installer Projet_05 si Windows affiche SmartScreen](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.12.0/Projet_05-SmartScreen-Windows.pdf) (1 page). Suis les quatre étapes en images.
 
 ## Mettre à jour Projet_05
 
