@@ -9,6 +9,11 @@ Projet_05 est un outil d’entraînement au poker préflop. Les deux installateu
 
 Ces liens donnent accès à la [dernière version stable](https://github.com/Derrocheur/Projet_05-telechargements/releases/latest) sans compte GitHub. Les deux installateurs sont distribués sans signature d’éditeur.
 
+## Guides PDF
+
+- [Mode d’emploi illustré de Projet_05](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.11.4/Projet_05-Mode-emploi.pdf) (10 pages) pour régler tes sessions, lire les grilles et revoir tes erreurs.
+- [Installer Projet_05 si Windows affiche SmartScreen](https://github.com/Derrocheur/Projet_05-telechargements/releases/download/v1.11.4/Projet_05-SmartScreen-Windows-1.11.4.pdf) (1 page) pour suivre les quatre étapes en images.
+
 ## Mettre à jour Projet_05
 
 **Windows · Si le message VCRUNTIME140.dll apparaît**, installe la version 1.11.4 ou une version plus récente avec le lien Windows ci-dessus. Tu peux l’installer par-dessus l’ancienne version. La mise à jour automatique de l’interface ne remplace pas le lanceur Windows. Garde le même navigateur et le même profil pour retrouver ta progression.
